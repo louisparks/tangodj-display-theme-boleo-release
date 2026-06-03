@@ -6,6 +6,10 @@ Boleo TangoDJ Theme by Louis Parks [@louistangphoto](https://instagram.com/louis
 
 A little opinionated, very customizable.  No coding required!
 
+## Screenshots
+
+![Boleo settings screen](assets/boleo-settings.png)
+
 ## Features
 
 - Configurable milonga logo
