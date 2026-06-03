@@ -4,7 +4,18 @@
 
 Boleo TangoDJ Theme by Louis Parks [@louistangphoto](https://instagram.com/louistangphoto).
 
-This repository is the minimal public release home for Boleo. It contains release information only; installable theme zips are attached to GitHub Releases.
+A little opinionated, very customizable.  No coding required!
+
+## Features
+
+- Configurable milonga logo
+- Configurable DJ name and event name.
+- Rich text park screen editor
+- Movable and resizable display elements with opacity controls.
+- Optional clock.
+- "Song in tanda" indicator styles: circles, text, or musical notes.
+- Advanced Title and Artist parsing with regex.
+- External `labels.json` for simple label localization.
 
 ## Download
 
@@ -17,21 +28,6 @@ Download the latest zip from [Releases](../../releases/latest).
 3. Copy the `boleo` folder into TangoDJ's Info Display themes folder.
 4. In TangoDJ, open the Info Display window and choose the `boleo` theme.
 
-## Features
-
-- Dark audience-facing TangoDJ Info Display theme.
-- Separate render modes for track, tanda, cortina, and park screens.
-- Configurable DJ name and event name.
-- Configurable milonga logo with upload, paste, scaling, and local storage.
-- Rich text park screen editor powered by Quill.
-- Movable and resizable display elements with opacity controls.
-- Optional clock.
-- Optional next tanda display.
-- Optional next song display.
-- Song indicator styles: circles, text, or musical notes.
-- Title and artist regex cleanup.
-- External `labels.json` for simple label localization.
-- Cortina next-tanda guard to avoid showing stale previous tanda data.
 
 ## Support
 
