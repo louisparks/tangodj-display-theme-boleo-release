@@ -1,6 +1,6 @@
 # Boleo TangoDJ Display Theme
 
-![Boleo theme preview](assets/preview.png)
+![Boleo theme preview](assets/boleo-preview.png)
 
 Boleo TangoDJ Theme by Louis Parks [@louistangphoto](https://instagram.com/louistangphoto).
 
