@@ -12,14 +12,18 @@ A little opinionated, very customizable.  No coding required!
 
 ## Features
 
-- Configurable milonga logo
-- Configurable DJ name and event name.
-- Rich text park screen editor
-- Movable and resizable display elements with opacity controls.
-- Optional clock.
-- "Song in tanda" indicator styles: circles, text, or musical notes.
-- Advanced Title and Artist parsing with regex.
-- External `labels.json` for simple label localization.
+- Synchronized Spanish/English lyrics from embedded `TDJ_LYRICS` LRC metadata.
+- Current + next lyric pair by default, with one-pair and three-pair options.
+- Automatic fitting to the lyrics frame, adjustable gap fading, and optional metadata expansion during instrumentals.
+- Separate normal and lyric-layout orchestra, title, and singer fields.
+- Independent English title, year, lyricist, composer, and translation-source fields.
+- Text templates such as `{title} ({year})` and `Lyrics: {lyricist} | Music: {composer}`.
+- Per-field visibility, font size, bold/italic, alignment, opacity, color, and auto-fit controls.
+- Double-click any field to open its settings; drag and resize with alignment guides.
+- Configurable milonga logo, DJ name, event name, clock, and next-tanda display.
+- Rich-text park screen editor and song-in-tanda indicator styles.
+
+Timed lyrics require a TangoDJ version with the Info Display playback API. Untimed lyric text does not activate synchronized display.
 
 ## Download
 
